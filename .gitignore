@@ -1,0 +1,8 @@
+delhivery_data.csv
+leg_level_data.csv
+trip_level_data.csv
+trip_final_standard_scaled.csv
+trip_final_minmax_scaled.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
